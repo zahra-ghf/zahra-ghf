@@ -38,7 +38,6 @@ The case studies explore topics such as experience curve analysis, customer qual
 
 ## Skills and Tools
 
-* Data analysis
 * Business analytics
 * Forecasting
 * Machine learning
